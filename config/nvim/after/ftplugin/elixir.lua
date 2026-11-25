@@ -1,1 +1,2 @@
-require('anhgelus.helpers').fmt.extern("elixir", "mix format")
+--require('anhgelus.helpers').fmt.extern("elixir", "mix format")
+vim.treesitter.start()

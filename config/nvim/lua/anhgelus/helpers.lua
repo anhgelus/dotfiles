@@ -29,7 +29,6 @@ M.fmt.extern = function (desc, callback)
     vim.api.nvim_create_autocmd({ "BufWritePost" }, {
         desc = "Auto-format " .. desc .. " files after saving",
         callback = function()
-            print("hello")
             vim.cmd("silent !" .. callback)
             vim.cmd.edit()
         end,
