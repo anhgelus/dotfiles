@@ -18,7 +18,7 @@
       // element's title property.
       context {
         emph[
-          #document.title - #authors.first().name
+          #document.title #if authors != () {[[ - #authors.first().name ]]}
         ]
       }
     ),

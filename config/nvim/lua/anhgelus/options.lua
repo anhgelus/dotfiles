@@ -68,11 +68,6 @@ vim.filetype.add({
 })
 vim.filetype.add({
     extension = {
-        scd = 'markdown'
-    }
-})
-vim.filetype.add({
-    extension = {
         td = 'typst'
     }
 })
